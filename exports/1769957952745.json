@@ -1,0 +1,15 @@
+{
+  "timestamp": 1769957952745,
+  "operation": {
+    "id": "settings:config:package"
+  },
+  "projectId": "create-an-ai-assignment-tutor-for",
+  "files": [
+    {
+      "path": "/mnt/data/create-an-ai-assignment-tutor-for/backend/.env",
+      "type": "text",
+      "size": 347,
+      "dependencies": false
+    }
+  ]
+}
