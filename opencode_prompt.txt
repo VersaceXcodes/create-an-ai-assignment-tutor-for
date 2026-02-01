@@ -119,7 +119,7 @@ Hi! Paste your assignment brief (and rubric if you have it).
 Tell me your module name + what part you’re stuck on, and I’ll break it into steps and help you plan it (without writing it for you).
 
 ## Current User Request
-when i ask about my assignment i get no output nothing comes fix this when i ask it something it should give me an output
+fix the preview
 
 Start by running the startup sequence, then pick the next feature to implement.
 
